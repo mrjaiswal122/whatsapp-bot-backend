@@ -1,0 +1,1 @@
+ALTER TABLE "template" ALTER COLUMN "template_id" SET DATA TYPE bigint;
